@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+---
+<BaseLayout title="Page not found | Pycon Builders" page="404">
+<div style="font-family: Inter, sans-serif; color: rgb(43, 47, 46); background: rgb(255, 255, 255);">
+  <div data-part="nav"><Nav active="home" /></div>
+  <section style="position: relative; overflow: hidden; background: rgb(12, 29, 26); color: rgb(255, 255, 255);">
+    <div aria-hidden="true" style="position: absolute; inset: 0; background-image: linear-gradient(rgba(227, 218, 203, 0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(227, 218, 203, 0.06) 1px, transparent 1px); background-size: 56px 56px;"></div>
+    <div style="position: relative; max-width: 1280px; margin: 0 auto; padding: 120px clamp(24px, 5vw, 72px); display: flex; flex-direction: column; gap: 24px">
+      <span class="pb-up" style="font-size: 13px; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; color: #e3dacb">404</span>
+      <h1 class="pb-up pb-d1" style="margin: 0; font-family: Outfit, sans-serif; font-size: 60px; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em">This page doesn't exist.</h1>
+      <p class="pb-up pb-d2" style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 600px; color: #dce8e4">The page you were looking for has moved or never existed.</p>
+      <div class="pb-up pb-d3" style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 8px">
+        <a href="/" class="pb-btn" style="display: inline-flex; align-items: center; padding: 16px 28px; border-radius: 999px; background: #e3dacb; color: #122925; font-size: 15px; font-weight: 600; text-decoration: none">Back to Home</a>
+        <a href="/discover-us/#contact" class="pb-btn" style="display: inline-flex; align-items: center; padding: 15px 27px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.6); color: #fff; font-size: 15px; font-weight: 600; text-decoration: none">Contact Us</a>
+      </div>
+    </div>
+  </section>
+  <div data-part="footer"><Footer /></div>
+</div>
+</BaseLayout>

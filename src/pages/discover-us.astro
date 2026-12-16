@@ -1,0 +1,251 @@
+---
+import { Image } from 'astro:assets';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import imgCraneDusk from '../assets/images/crane-dusk.jpg';
+import imgTowerConstruction from '../assets/images/tower-construction.jpg';
+---
+<BaseLayout title="Discover Us – About, Contact & Careers | Pycon Builders" page="discover">
+<div data-part="discoverus"><div style="font-family: Inter, sans-serif; color: rgb(43, 47, 46); background: rgb(255, 255, 255);">
+  <div data-part="nav"><Nav active="discover" /></div>
+
+  <section style="position: relative; overflow: hidden; background: rgb(15, 38, 34); color: rgb(255, 255, 255);">
+    <Image src={imgCraneDusk} quality={80} alt="" aria-hidden="true" class="pb-ken" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; opacity: 0.55;" />
+    <div aria-hidden="true" style="position: absolute; inset: 0px; background: linear-gradient(90deg, rgba(15, 38, 34, 0.97) 0%, rgba(24, 54, 49, 0.88) 45%, rgba(24, 54, 49, 0.45) 100%);"></div>
+    <div aria-hidden="true" style="position: absolute; inset: 0px; background-image: linear-gradient(rgba(227, 218, 203, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(227, 218, 203, 0.05) 1px, transparent 1px); background-size: 56px 56px;"></div>
+    <div aria-hidden="true" style="position: absolute; left: 0px; right: 0px; bottom: 0px; height: 4px; background: linear-gradient(90deg, rgb(184, 149, 90), rgb(227, 218, 203) 60%, rgba(227, 218, 203, 0));"></div>
+    <div style="position: relative; max-width: 1280px; margin: 0px auto; padding: 104px clamp(24px, 5vw, 72px) 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center;">
+      <div style="flex: 1.4 1 560px; display: flex; flex-direction: column; gap: 22px; min-width: 0px;">
+        <span class="pb-up" style="font-size: 13px; color: rgb(197, 211, 207);">Home / <span style="color: rgb(227, 218, 203);">Discover Us</span></span>
+        <h1 class="pb-up pb-d1" style="margin: 0px; font-family: Outfit, sans-serif; font-size: 68px; font-weight: 700; line-height: 1.04; letter-spacing: -0.02em;">Discover Pycon Builders</h1>
+        <p class="pb-up pb-d2" style="margin: 0px; font-size: 19px; line-height: 1.6; max-width: 600px; color: rgb(220, 232, 228);">Who we are, how to reach us and how to join our team, all on one page.</p>
+        <div class="pb-up pb-d3" style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 6px;">
+          <span style="padding: 9px 16px; border-radius: 999px; border: 1px solid rgba(227, 218, 203, 0.45); color: rgb(227, 218, 203); font-size: 14px; font-weight: 600;">Build with purpose</span>
+          <span style="padding: 9px 16px; border-radius: 999px; border: 1px solid rgba(227, 218, 203, 0.45); color: rgb(227, 218, 203); font-size: 14px; font-weight: 600;">Innovate with responsibility</span>
+          <span style="padding: 9px 16px; border-radius: 999px; border: 1px solid rgba(227, 218, 203, 0.45); color: rgb(227, 218, 203); font-size: 14px; font-weight: 600;">Live in harmony</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav aria-label="Discover Us sections" style="position: sticky; top: 0px; z-index: 10; background: rgba(255, 255, 255, 0.96); border-bottom: 1px solid rgb(227, 224, 217); box-shadow: rgba(20, 23, 22, 0.35) 0px 10px 24px -20px;">
+    <div style="max-width: 1280px; margin: 0px auto; padding: 28px clamp(24px, 5vw, 72px); display: flex; gap: 14px; flex-wrap: wrap; align-items: center;">
+      <a href="#about" data-on="t.pick" class="pb-chip" aria-current="true" style="padding: 11px 22px; border-radius: 999px; font-size: 14px; font-weight: 600; text-decoration: none; transition: background-color 0.3s, color 0.3s; background: rgb(24, 54, 49); color: rgb(255, 255, 255);">About Us</a><a href="#contact" data-on="t.pick" class="pb-chip" aria-current="false" style="padding: 11px 22px; border-radius: 999px; font-size: 14px; font-weight: 600; text-decoration: none; transition: background-color 0.3s, color 0.3s; background: rgb(239, 237, 232); color: rgb(43, 47, 46);">Contact Us</a><a href="#careers" data-on="t.pick" class="pb-chip" aria-current="false" style="padding: 11px 22px; border-radius: 999px; font-size: 14px; font-weight: 600; text-decoration: none; transition: background-color 0.3s, color 0.3s; background: rgb(239, 237, 232); color: rgb(43, 47, 46);">Careers</a>
+    </div>
+  </nav>
+
+  <section id="about" style="max-width: 1280px; margin: 0px auto; padding: 150px clamp(24px, 5vw, 72px) 140px; display: flex; flex-direction: column; gap: 110px;">
+    <div style="display: flex; flex-wrap: wrap; gap: 80px; align-items: center;">
+      <div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 24px;">
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: rgb(42, 95, 85);">— A · About us</span>
+        <h2 style="margin: 0px; font-family: Outfit, sans-serif; font-size: 44px; font-weight: 600; line-height: 1.12; color: rgb(20, 23, 22);">Engineering possibilities. Shaping environments. Building responsibly.</h2>
+        <p style="margin: 0px; font-size: 17px; line-height: 1.8; color: rgb(61, 66, 65);">Pycon Builders is a construction and building solutions organisation bringing together concrete block manufacturing, architectural design, construction execution and Project Management Consultancy (PMC). We view the built environment as an interconnected discipline in which materials, design, engineering, execution and the environment must work together.</p>
+        <p style="margin: 0px; font-size: 17px; line-height: 1.8; color: rgb(61, 66, 65);">Our purpose is to connect the material with the space it helps create: from manufacturing dependable building products to planning, designing and delivering built environments with technical care and environmental awareness.</p>
+      </div>
+      <Image src={imgTowerConstruction} quality={80} alt="Multi-storey building under construction with a tower crane at sunset" class="pb-reveal" style="flex: 1 1 400px; width: 100%; max-width: 520px; height: 520px; object-fit: cover; object-position: center 30%; border-radius: 28px;" />
+    </div>
+
+    <div class="pb-reveal" style="border-radius: 32px; background: rgb(24, 54, 49); color: rgb(255, 255, 255); padding: 72px 64px; display: flex; flex-wrap: wrap; gap: 64px;">
+      <div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 18px;">
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: rgb(227, 218, 203);">— Founders</span>
+        <h3 style="margin: 0px; font-family: Outfit, sans-serif; font-size: 34px; font-weight: 600; line-height: 1.2; color: rgb(255, 255, 255);">Two founders. One shared vision. A different perspective on building.</h3>
+        <div style="display: flex; flex-direction: column; gap: 6px; padding-top: 10px;"><strong style="font-family: Outfit, sans-serif; font-size: 22px; color: rgb(227, 218, 203);">Adhiseshan Perumal &amp; Yogadharshini Panneer</strong><span style="font-size: 15px; color: rgb(169, 194, 188);">Life partners · Founders, Pycon Builders</span></div>
+        <blockquote style="margin: 18px 0px 0px; padding: 22px 26px; border-left: 3px solid rgb(184, 149, 90); background: rgba(255, 255, 255, 0.05); border-radius: 0px 16px 16px 0px; font-family: Outfit, sans-serif; font-size: 21px; line-height: 1.45; color: rgb(255, 255, 255);">We began with concrete blocks. Our ambition is to contribute to a better philosophy of building.</blockquote>
+      </div>
+      <div style="flex: 1.3 1 480px; display: flex; flex-direction: column; gap: 18px; font-size: 16px; line-height: 1.8; color: rgb(220, 232, 228);">
+        <p style="margin: 0px;">Every meaningful venture begins with a belief. Ours began with the conviction that construction must stand for more than creating buildings. It must be guided by the responsibility to create, preserve and coexist.</p>
+        <p style="margin: 0px;">Founded by life partners Adhiseshan Perumal and Yogadharshini Panneer, Pycon Builders represents a shared ambition to rethink how we build and how the built environment interacts with people, culture and nature. Our journey began with concrete blocks, but our vision was always larger than a building material.</p>
+        <p style="margin: 0px;">We believe the Earth is a shared home for people, plants, animals and countless interconnected forms of life. Every road, structure and landscape intervention carries an environmental responsibility. The decisions made by the construction industry shape not only the spaces we occupy today, but also the environments future generations will inherit.</p>
+        <p style="margin: 0px;">This belief guides our ambition: to advance a construction culture that respects natural resources, embraces innovation, responds to climate, preserves cultural identity and places ecological balance at the heart of development.</p>
+      </div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 32px; align-items: start;">
+      <div class="pb-reveal" style="border-radius: 28px; background: rgb(239, 237, 232); padding: 52px; display: flex; flex-direction: column; gap: 18px;">
+        <span class="pb-gold" style="font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: rgb(42, 95, 85);">Our vision</span>
+        <strong style="font-family: Outfit, sans-serif; font-size: 28px; line-height: 1.25; color: rgb(20, 23, 22);">Rerooting the world. Reimagining the future of construction.</strong>
+        <p style="margin: 0px; font-size: 17px; line-height: 1.8; color: rgb(61, 66, 65);">To contribute to a future where architecture, engineering and nature work as complementary forces. We envision climate-responsive environments, resource-conscious building systems and spaces that preserve cultural identity while supporting innovation and human well-being. We aspire to make construction a force for environmental responsibility and a more harmonious relationship between humanity and the natural world.</p>
+      </div>
+      <div class="pb-reveal" style="border-radius: 28px; border: 1px solid rgb(227, 224, 217); padding: 52px; display: flex; flex-direction: column; gap: 22px;">
+        <span class="pb-gold" style="font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: rgb(42, 95, 85);">Our mission</span>
+        <strong style="font-family: Outfit, sans-serif; font-size: 28px; line-height: 1.25; color: rgb(20, 23, 22);">Building today with an understanding of tomorrow.</strong>
+        <ul style="margin: 0px; padding: 0px; list-style: none; display: flex; flex-direction: column; gap: 14px;"><li style="display: flex; gap: 14px; font-size: 16px; line-height: 1.65; color: rgb(61, 66, 65);"><span aria-hidden="true" style="flex: 0 0 auto; margin-top: 9px; width: 8px; height: 8px; border-radius: 2px; background: rgb(184, 149, 90); transform: rotate(45deg);"></span><span><strong style="color: rgb(20, 23, 22);">Material innovation:</strong> Develop and promote efficient, responsible building materials and construction systems.</span></li><li style="display: flex; gap: 14px; font-size: 16px; line-height: 1.65; color: rgb(61, 66, 65);"><span aria-hidden="true" style="flex: 0 0 auto; margin-top: 9px; width: 8px; height: 8px; border-radius: 2px; background: rgb(184, 149, 90); transform: rotate(45deg);"></span><span><strong style="color: rgb(20, 23, 22);">Architectural excellence:</strong> Create functional, contextual and climate-responsive spaces rooted in thoughtful design.</span></li><li style="display: flex; gap: 14px; font-size: 16px; line-height: 1.65; color: rgb(61, 66, 65);"><span aria-hidden="true" style="flex: 0 0 auto; margin-top: 9px; width: 8px; height: 8px; border-radius: 2px; background: rgb(184, 149, 90); transform: rotate(45deg);"></span><span><strong style="color: rgb(20, 23, 22);">Environmental responsibility:</strong> Encourage resource efficiency, reduced material wastage and lower construction-related carbon footprints.</span></li><li style="display: flex; gap: 14px; font-size: 16px; line-height: 1.65; color: rgb(61, 66, 65);"><span aria-hidden="true" style="flex: 0 0 auto; margin-top: 9px; width: 8px; height: 8px; border-radius: 2px; background: rgb(184, 149, 90); transform: rotate(45deg);"></span><span><strong style="color: rgb(20, 23, 22);">Integrated delivery:</strong> Connect manufacturing, architecture, engineering and construction through coordinated processes.</span></li><li style="display: flex; gap: 14px; font-size: 16px; line-height: 1.65; color: rgb(61, 66, 65);"><span aria-hidden="true" style="flex: 0 0 auto; margin-top: 9px; width: 8px; height: 8px; border-radius: 2px; background: rgb(184, 149, 90); transform: rotate(45deg);"></span><span><strong style="color: rgb(20, 23, 22);">Cultural and ecological continuity:</strong> Respect regional identity, biodiversity, natural landscapes and the well-being of all living beings.</span></li><li style="display: flex; gap: 14px; font-size: 16px; line-height: 1.65; color: rgb(61, 66, 65);"><span aria-hidden="true" style="flex: 0 0 auto; margin-top: 9px; width: 8px; height: 8px; border-radius: 2px; background: rgb(184, 149, 90); transform: rotate(45deg);"></span><span><strong style="color: rgb(20, 23, 22);">Technology and accountability:</strong> Use BIM, digital coordination and disciplined project management to improve accuracy, transparency and execution.</span></li></ul>
+      </div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 36px;">
+      <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px;"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: rgb(42, 95, 85);">— What we do</span><h3 style="margin: 0px; font-family: Outfit, sans-serif; font-size: 36px; font-weight: 600; line-height: 1.15; color: rgb(20, 23, 22);">Two wings, one integrated process</h3></div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 32px; align-items: stretch;">
+        <a href="/manufacturing/" class="pb-reveal" style="border: 1px solid rgb(227, 224, 217); border-radius: 28px; padding: 48px; display: flex; flex-direction: column; gap: 18px; text-decoration: none;">
+          <span class="pb-gold" style="font-family: Outfit, sans-serif; font-size: 15px; font-weight: 700; color: rgb(184, 149, 90);">A</span>
+          <strong style="font-family: Outfit, sans-serif; font-size: 26px; color: rgb(20, 23, 22);">Concrete Block Manufacturing</strong>
+          <span style="font-size: 16px; font-weight: 600; color: rgb(42, 95, 85);">Building materials with consistency and purpose</span>
+          <span style="font-size: 16px; line-height: 1.7; color: rgb(61, 66, 65);">Our manufacturing wing focuses on producing concrete masonry blocks that support dependable, efficient construction.</span>
+          <ul style="margin: 0px; padding: 0px; list-style: none; display: flex; flex-direction: column; gap: 14px;"><li style="display: flex; gap: 14px; font-size: 16px; line-height: 1.65; color: rgb(61, 66, 65);"><span aria-hidden="true" style="flex: 0 0 auto; margin-top: 9px; width: 8px; height: 8px; border-radius: 2px; background: rgb(184, 149, 90); transform: rotate(45deg);"></span><span><strong style="color: rgb(20, 23, 22);">Product range:</strong> Solid concrete blocks in 4-inch, 6-inch and 8-inch sizes.</span></li><li style="display: flex; gap: 14px; font-size: 16px; line-height: 1.65; color: rgb(61, 66, 65);"><span aria-hidden="true" style="flex: 0 0 auto; margin-top: 9px; width: 8px; height: 8px; border-radius: 2px; background: rgb(184, 149, 90); transform: rotate(45deg);"></span><span><strong style="color: rgb(20, 23, 22);">Production focus:</strong> Consistent dimensions, material handling and quality checks throughout the manufacturing process.</span></li><li style="display: flex; gap: 14px; font-size: 16px; line-height: 1.65; color: rgb(61, 66, 65);"><span aria-hidden="true" style="flex: 0 0 auto; margin-top: 9px; width: 8px; height: 8px; border-radius: 2px; background: rgb(184, 149, 90); transform: rotate(45deg);"></span><span><strong style="color: rgb(20, 23, 22);">Operational discipline:</strong> Attention to raw materials, production processes, curing, storage and dispatch.</span></li><li style="display: flex; gap: 14px; font-size: 16px; line-height: 1.65; color: rgb(61, 66, 65);"><span aria-hidden="true" style="flex: 0 0 auto; margin-top: 9px; width: 8px; height: 8px; border-radius: 2px; background: rgb(184, 149, 90); transform: rotate(45deg);"></span><span><strong style="color: rgb(20, 23, 22);">Future direction:</strong> Exploring additional building products and material solutions as the business evolves.</span></li></ul>
+          <span style="margin-top: auto; padding-top: 8px; font-size: 15px; font-weight: 600; color: rgb(24, 54, 49);">Explore manufacturing →</span>
+        </a>
+        <a href="/construction/" class="pb-reveal" style="border: 1px solid rgb(227, 224, 217); border-radius: 28px; padding: 48px; display: flex; flex-direction: column; gap: 18px; text-decoration: none;">
+          <span class="pb-gold" style="font-family: Outfit, sans-serif; font-size: 15px; font-weight: 700; color: rgb(184, 149, 90);">B</span>
+          <strong style="font-family: Outfit, sans-serif; font-size: 26px; color: rgb(20, 23, 22);">Architecture &amp; Construction</strong>
+          <span style="font-size: 16px; font-weight: 600; color: rgb(42, 95, 85);">From design intent to built reality</span>
+          <span style="font-size: 16px; line-height: 1.7; color: rgb(61, 66, 65);">Our construction wing integrates architectural thinking, technical coordination and practical site execution.</span>
+          <ul style="margin: 0px; padding: 0px; list-style: none; display: flex; flex-direction: column; gap: 14px;"><li style="display: flex; gap: 14px; font-size: 16px; line-height: 1.65; color: rgb(61, 66, 65);"><span aria-hidden="true" style="flex: 0 0 auto; margin-top: 9px; width: 8px; height: 8px; border-radius: 2px; background: rgb(184, 149, 90); transform: rotate(45deg);"></span><span><strong style="color: rgb(20, 23, 22);">Contextual design:</strong> Responding to site, climate, culture, orientation and the needs of the people who use each space.</span></li><li style="display: flex; gap: 14px; font-size: 16px; line-height: 1.65; color: rgb(61, 66, 65);"><span aria-hidden="true" style="flex: 0 0 auto; margin-top: 9px; width: 8px; height: 8px; border-radius: 2px; background: rgb(184, 149, 90); transform: rotate(45deg);"></span><span><strong style="color: rgb(20, 23, 22);">Climate-responsive values:</strong> Prioritising daylight, ventilation, shading, thermal comfort and appropriate material selection.</span></li><li style="display: flex; gap: 14px; font-size: 16px; line-height: 1.65; color: rgb(61, 66, 65);"><span aria-hidden="true" style="flex: 0 0 auto; margin-top: 9px; width: 8px; height: 8px; border-radius: 2px; background: rgb(184, 149, 90); transform: rotate(45deg);"></span><span><strong style="color: rgb(20, 23, 22);">Cultural and human values:</strong> Bringing regional identity, accessibility, functionality and meaningful spatial experiences into design.</span></li><li style="display: flex; gap: 14px; font-size: 16px; line-height: 1.65; color: rgb(61, 66, 65);"><span aria-hidden="true" style="flex: 0 0 auto; margin-top: 9px; width: 8px; height: 8px; border-radius: 2px; background: rgb(184, 149, 90); transform: rotate(45deg);"></span><span><strong style="color: rgb(20, 23, 22);">Digital design:</strong> Using BIM, 3D visualisation and coordinated documentation to improve design communication and accuracy.</span></li><li style="display: flex; gap: 14px; font-size: 16px; line-height: 1.65; color: rgb(61, 66, 65);"><span aria-hidden="true" style="flex: 0 0 auto; margin-top: 9px; width: 8px; height: 8px; border-radius: 2px; background: rgb(184, 149, 90); transform: rotate(45deg);"></span><span><strong style="color: rgb(20, 23, 22);">Construction delivery:</strong> Connecting drawings and specifications with site coordination, workmanship and quality monitoring.</span></li></ul>
+          <span style="margin-top: auto; padding-top: 8px; font-size: 15px; font-weight: 600; color: rgb(24, 54, 49);">Explore construction →</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="pb-reveal" style="border-radius: 32px; background: rgb(20, 23, 22); color: rgb(255, 255, 255); padding: 72px 64px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center;">
+      <div style="flex: 1.4 1 520px; display: flex; flex-direction: column; gap: 16px;">
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: rgb(227, 218, 203);">— Our bigger idea</span>
+        <p style="margin: 0px; font-family: Outfit, sans-serif; font-size: 26px; line-height: 1.45; color: rgb(255, 255, 255);">Concrete blocks are the foundation of our journey, not the boundaries of our ambition.</p>
+        <p style="margin: 0px; font-size: 16px; line-height: 1.8; color: rgb(201, 204, 203);">We aspire to explore responsible building systems, efficient material technologies and climate-responsive architecture that reduce environmental impact. For us, progress must be measured not only by what we construct, but also by what we preserve.</p>
+      </div>
+      <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 10px; font-family: Outfit, sans-serif; font-size: 22px; font-weight: 600; line-height: 1.35; color: rgb(227, 218, 203);">
+        <span>Build with purpose.</span><span>Innovate with responsibility.</span><span>Live in harmony.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="background: rgb(239, 237, 232); padding: 130px 0px 140px;">
+    <div style="max-width: 1280px; margin: 0px auto; padding: 0px clamp(24px, 5vw, 72px); display: flex; flex-direction: column; gap: 56px;">
+      <div style="display: flex; flex-direction: column; gap: 14px;"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: rgb(42, 95, 85);">— B · Contact us</span><h2 style="margin: 0px; font-family: Outfit, sans-serif; font-size: 44px; font-weight: 600; color: rgb(20, 23, 22);">Talk to our team</h2></div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px;">
+        <div class="pb-hc pb-reveal" style="background: rgb(255, 255, 255); border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 12px;"><strong style="font-family: Outfit, sans-serif; font-size: 18px; color: rgb(20, 23, 22);">Factory Address</strong><span style="font-size: 14px; line-height: 1.6; color: rgb(61, 66, 65);">Krishnagiri – 635203, Tamil Nadu</span></div>
+        <div class="pb-hc pb-reveal" style="background: rgb(255, 255, 255); border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 12px;"><strong style="font-family: Outfit, sans-serif; font-size: 18px; color: rgb(20, 23, 22);">Phone</strong><a href="tel:+919600646119" style="font-size: 15px; line-height: 1.9; text-decoration: none;">+91 96006 46119</a><a href="tel:+919600656119" style="font-size: 15px; line-height: 1.9; text-decoration: none;">+91 96006 56119</a><a href="tel:+919384803789" style="font-size: 15px; line-height: 1.9; text-decoration: none;">Factory: +91 93848 03789</a><a href="tel:+919600700367" style="font-size: 15px; line-height: 1.9; text-decoration: none;">+91 96007 00367</a></div>
+        <div class="pb-hc pb-reveal" style="background: rgb(255, 255, 255); border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 12px;"><strong style="font-family: Outfit, sans-serif; font-size: 18px; color: rgb(20, 23, 22);">Email &amp; WhatsApp</strong><a href="mailto:pyconbuilders@gmail.com" style="font-size: 14px; text-decoration: none;">pyconbuilders@gmail.com</a><span style="font-size: 14px; line-height: 1.8; color: rgb(61, 66, 65);">WhatsApp: <a href="https://wa.me/919600646119" style="text-decoration: none;">+91 96006 46119</a> · <a href="https://wa.me/919600656119" style="text-decoration: none;">+91 96006 56119</a></span><a href="https://wa.me/919600646119" class="pb-inv" style="align-self: flex-start; margin-top: 6px; padding: 10px 18px; border-radius: 999px; background: rgb(24, 54, 49); color: rgb(255, 255, 255); font-size: 13px; font-weight: 600; text-decoration: none;">Chat on WhatsApp</a></div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 32px;">
+        <div class="pb-reveal" style="flex: 1 1 460px; min-height: 560px; border-radius: 24px; overflow: hidden; background: rgb(233, 236, 230); position: relative; display: flex; flex-direction: column;">
+          <img src="/images/factory-map.svg" alt="Map showing the Pycon Builders factory near Bargur, Krishnagiri" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover;">
+          <div class="pb-in" style="position: relative; margin: auto 28px 28px; padding: 24px 28px; border-radius: 18px; background: rgb(255, 255, 255); display: flex; flex-direction: column; gap: 6px; box-shadow: rgba(0, 0, 0, 0.35) 0px 16px 32px -16px;"><strong style="font-family: Outfit, sans-serif; font-size: 18px; color: rgb(20, 23, 22);">Factory address</strong><span style="font-size: 14px; line-height: 1.6; color: rgb(61, 66, 65);">Krishnagiri – 635203, Tamil Nadu</span><a href="https://maps.app.goo.gl/fXokPTTtKtahbj828" target="_blank" rel="noopener" class="pb-btn" style="align-self: flex-start; margin-top: 8px; padding: 10px 18px; border-radius: 999px; background: rgb(24, 54, 49); color: rgb(255, 255, 255); font-size: 13px; font-weight: 600; text-decoration: none;">Open in Google Maps ↗</a></div>
+        </div>
+        <form class="pb-reveal" style="flex: 1 1 520px; background: rgb(255, 255, 255); border-radius: 28px; padding: 48px; display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); gap: 20px; align-content: start;">
+          <strong style="grid-column: span 2; margin-bottom: 8px; font-family: Outfit, sans-serif; font-size: 26px; color: rgb(20, 23, 22);">Business enquiry</strong>
+          <input aria-label="Full name" placeholder="Full name" style="padding: 16px 18px; border-radius: 14px; border: 1px solid rgb(207, 203, 194); font-size: 15px; font-family: Inter, sans-serif;">
+          <input aria-label="Phone" placeholder="Phone" style="padding: 16px 18px; border-radius: 14px; border: 1px solid rgb(207, 203, 194); font-size: 15px; font-family: Inter, sans-serif;">
+          <input aria-label="Email" placeholder="Email" style="padding: 16px 18px; border-radius: 14px; border: 1px solid rgb(207, 203, 194); font-size: 15px; font-family: Inter, sans-serif;">
+          <select aria-label="Enquiry type" style="padding: 16px 18px; border-radius: 14px; border: 1px solid rgb(207, 203, 194); font-size: 15px; font-family: Inter, sans-serif; background: rgb(255, 255, 255);"><option>Concrete blocks</option><option>Construction</option><option>Architecture &amp; interiors</option><option>Other</option></select>
+          <textarea aria-label="Message" rows="5" placeholder="Message" style="grid-column: span 2; padding: 16px 18px; border-radius: 14px; border: 1px solid rgb(207, 203, 194); font-size: 15px; font-family: Inter, sans-serif;"></textarea>
+          <button type="button" data-on="send" class="pb-btn" style="grid-column: span 2; padding: 16px; border: 0px; border-radius: 999px; background: rgb(24, 54, 49); color: rgb(255, 255, 255); font-family: Inter, sans-serif; font-size: 15px; font-weight: 600; cursor: pointer;"><span data-v="sendLabel">Send Enquiry</span></button>
+          <div data-if="sent" hidden><span class="pb-in" role="status" style="grid-column: span 2; font-size: 14px; font-weight: 500; color: rgb(24, 54, 49); text-align: center;">Thank you. Our team will get back to you shortly.</span></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="careers" style="max-width: 1280px; margin: 0px auto; padding: 100px clamp(24px, 5vw, 72px); display: flex; flex-direction: column; gap: 44px;">
+    <div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-end;">
+      <div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 14px;"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: rgb(42, 95, 85);">— C · Careers</span><h2 style="margin: 0px; font-family: Outfit, sans-serif; font-size: 44px; font-weight: 600; line-height: 1.12; color: rgb(20, 23, 22);">Build your career with Pycon Builders</h2></div>
+      <p style="flex: 1 1 400px; margin: 0px; font-size: 16px; line-height: 1.7; color: rgb(61, 66, 65);">We are growing across block manufacturing and construction, and we look for people who take pride in good work.</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px;">
+      <div class="pb-hc pb-reveal" style="border-radius: 20px; background: rgb(239, 237, 232); padding: 24px; display: flex; flex-direction: column; gap: 6px;"><strong style="font-family: Outfit, sans-serif; font-size: 18px; color: rgb(20, 23, 22);">Hands-on work</strong><span style="font-size: 14px; line-height: 1.5; color: rgb(61, 66, 65);">Work on a modern automated plant and real sites.</span></div>
+      <div class="pb-hc pb-reveal" style="border-radius: 20px; background: rgb(239, 237, 232); padding: 24px; display: flex; flex-direction: column; gap: 6px;"><strong style="font-family: Outfit, sans-serif; font-size: 18px; color: rgb(20, 23, 22);">Two divisions</strong><span style="font-size: 14px; line-height: 1.5; color: rgb(61, 66, 65);">Room to learn across block making and construction.</span></div>
+      <div class="pb-hc pb-reveal" style="border-radius: 20px; background: rgb(239, 237, 232); padding: 24px; display: flex; flex-direction: column; gap: 6px;"><strong style="font-family: Outfit, sans-serif; font-size: 18px; color: rgb(20, 23, 22);">Growing company</strong><span style="font-size: 14px; line-height: 1.5; color: rgb(61, 66, 65);">New product lines mean new roles.</span></div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 12px;">
+      <strong style="font-family: Outfit, sans-serif; font-size: 24px; color: rgb(20, 23, 22);">Current openings</strong>
+      
+        <div style="border: 1px solid rgb(227, 224, 217); border-radius: 20px; overflow: hidden;">
+          <button type="button" data-on="j.toggle" aria-expanded="true" style="width: 100%; border: 0px; background: rgb(255, 255, 255); padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; cursor: pointer; text-align: left; font-family: Inter, sans-serif;">
+            <span style="display: flex; flex-direction: column; gap: 4px;"><strong style="font-family: Outfit, sans-serif; font-size: 20px; color: rgb(20, 23, 22);">Operations &amp; Project Manager</strong><span style="font-size: 14px; color: rgb(107, 113, 111);">Construction · 5–8 years</span></span>
+            <span style="padding: 8px 16px; border-radius: 999px; background: rgb(238, 244, 242); color: rgb(24, 54, 49); font-size: 13px; font-weight: 600;"><span data-v="j.label">Hide details</span></span>
+          </button>
+          <div data-if="j.open" hidden>
+            <div class="pb-in" style="padding: 0px 28px 28px; display: flex; flex-direction: column; gap: 14px; font-size: 14px; line-height: 1.7; color: rgb(61, 66, 65);">
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
+                <div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 14px; background: rgb(247, 246, 243);"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(107, 113, 111);">Minimum qualification</span><span style="font-size: 15px; color: rgb(20, 23, 22);">B.E. Civil / B.Arch / M.Arch / M.Tech Construction Management</span></div>
+                <div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 14px; background: rgb(247, 246, 243);"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(107, 113, 111);">Preferred experience</span><span style="font-size: 15px; color: rgb(20, 23, 22);">5–8 years</span></div>
+                <div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 14px; background: rgb(247, 246, 243);"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(107, 113, 111);">Essential qualities</span><span style="font-size: 15px; color: rgb(20, 23, 22);">Leadership, planning, coordination, problem-solving, accountability</span></div>
+              </div>
+              <a href="#apply" data-on="j.pick" class="pb-btn" style="align-self: flex-start; padding: 12px 22px; border-radius: 999px; background: rgb(24, 54, 49); color: rgb(255, 255, 255); font-size: 14px; font-weight: 600; text-decoration: none;">Apply Now</a>
+            </div>
+          </div>
+        </div>
+      
+        <div style="border: 1px solid rgb(227, 224, 217); border-radius: 20px; overflow: hidden;">
+          <button type="button" data-on="j.toggle" aria-expanded="false" style="width: 100%; border: 0px; background: rgb(255, 255, 255); padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; cursor: pointer; text-align: left; font-family: Inter, sans-serif;">
+            <span style="display: flex; flex-direction: column; gap: 4px;"><strong style="font-family: Outfit, sans-serif; font-size: 20px; color: rgb(20, 23, 22);">Civil / Site Engineer</strong><span style="font-size: 14px; color: rgb(107, 113, 111);">Construction · 2–5 years</span></span>
+            <span style="padding: 8px 16px; border-radius: 999px; background: rgb(238, 244, 242); color: rgb(24, 54, 49); font-size: 13px; font-weight: 600;"><span data-v="j.label">View details</span></span>
+          </button>
+          <div data-if="j.open" hidden>
+            <div class="pb-in" style="padding: 0px 28px 28px; display: flex; flex-direction: column; gap: 14px; font-size: 14px; line-height: 1.7; color: rgb(61, 66, 65);">
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
+                <div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 14px; background: rgb(247, 246, 243);"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(107, 113, 111);">Minimum qualification</span><span style="font-size: 15px; color: rgb(20, 23, 22);">B.E. Civil / Diploma Civil</span></div>
+                <div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 14px; background: rgb(247, 246, 243);"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(107, 113, 111);">Preferred experience</span><span style="font-size: 15px; color: rgb(20, 23, 22);">2–5 years</span></div>
+                <div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 14px; background: rgb(247, 246, 243);"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(107, 113, 111);">Essential qualities</span><span style="font-size: 15px; color: rgb(20, 23, 22);">Site execution, drawings, measurements, quality, labour coordination</span></div>
+              </div>
+              <a href="#apply" data-on="j.pick" class="pb-btn" style="align-self: flex-start; padding: 12px 22px; border-radius: 999px; background: rgb(24, 54, 49); color: rgb(255, 255, 255); font-size: 14px; font-weight: 600; text-decoration: none;">Apply Now</a>
+            </div>
+          </div>
+        </div>
+      
+        <div style="border: 1px solid rgb(227, 224, 217); border-radius: 20px; overflow: hidden;">
+          <button type="button" data-on="j.toggle" aria-expanded="false" style="width: 100%; border: 0px; background: rgb(255, 255, 255); padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; cursor: pointer; text-align: left; font-family: Inter, sans-serif;">
+            <span style="display: flex; flex-direction: column; gap: 4px;"><strong style="font-family: Outfit, sans-serif; font-size: 20px; color: rgb(20, 23, 22);">QS / BOQ / Billing Engineer</strong><span style="font-size: 14px; color: rgb(107, 113, 111);">Construction · 2–4 years</span></span>
+            <span style="padding: 8px 16px; border-radius: 999px; background: rgb(238, 244, 242); color: rgb(24, 54, 49); font-size: 13px; font-weight: 600;"><span data-v="j.label">View details</span></span>
+          </button>
+          <div data-if="j.open" hidden>
+            <div class="pb-in" style="padding: 0px 28px 28px; display: flex; flex-direction: column; gap: 14px; font-size: 14px; line-height: 1.7; color: rgb(61, 66, 65);">
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
+                <div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 14px; background: rgb(247, 246, 243);"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(107, 113, 111);">Minimum qualification</span><span style="font-size: 15px; color: rgb(20, 23, 22);">B.E. Civil / Diploma Civil / Quantity Surveying</span></div>
+                <div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 14px; background: rgb(247, 246, 243);"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(107, 113, 111);">Preferred experience</span><span style="font-size: 15px; color: rgb(20, 23, 22);">2–4 years</span></div>
+                <div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 14px; background: rgb(247, 246, 243);"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(107, 113, 111);">Essential qualities</span><span style="font-size: 15px; color: rgb(20, 23, 22);">BOQ, estimation, rate analysis, Excel, billing, cost control</span></div>
+              </div>
+              <a href="#apply" data-on="j.pick" class="pb-btn" style="align-self: flex-start; padding: 12px 22px; border-radius: 999px; background: rgb(24, 54, 49); color: rgb(255, 255, 255); font-size: 14px; font-weight: 600; text-decoration: none;">Apply Now</a>
+            </div>
+          </div>
+        </div>
+      
+        <div style="border: 1px solid rgb(227, 224, 217); border-radius: 20px; overflow: hidden;">
+          <button type="button" data-on="j.toggle" aria-expanded="false" style="width: 100%; border: 0px; background: rgb(255, 255, 255); padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; cursor: pointer; text-align: left; font-family: Inter, sans-serif;">
+            <span style="display: flex; flex-direction: column; gap: 4px;"><strong style="font-family: Outfit, sans-serif; font-size: 20px; color: rgb(20, 23, 22);">Sales &amp; Marketing Executive</strong><span style="font-size: 14px; color: rgb(107, 113, 111);">Sales · 1–3 years</span></span>
+            <span style="padding: 8px 16px; border-radius: 999px; background: rgb(238, 244, 242); color: rgb(24, 54, 49); font-size: 13px; font-weight: 600;"><span data-v="j.label">View details</span></span>
+          </button>
+          <div data-if="j.open" hidden>
+            <div class="pb-in" style="padding: 0px 28px 28px; display: flex; flex-direction: column; gap: 14px; font-size: 14px; line-height: 1.7; color: rgb(61, 66, 65);">
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
+                <div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 14px; background: rgb(247, 246, 243);"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(107, 113, 111);">Minimum qualification</span><span style="font-size: 15px; color: rgb(20, 23, 22);">Any degree / BBA / B.Com / MBA Marketing</span></div>
+                <div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 14px; background: rgb(247, 246, 243);"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(107, 113, 111);">Preferred experience</span><span style="font-size: 15px; color: rgb(20, 23, 22);">1–3 years</span></div>
+                <div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 14px; background: rgb(247, 246, 243);"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(107, 113, 111);">Essential qualities</span><span style="font-size: 15px; color: rgb(20, 23, 22);">Communication, lead generation, follow-up, negotiation, digital marketing</span></div>
+              </div>
+              <a href="#apply" data-on="j.pick" class="pb-btn" style="align-self: flex-start; padding: 12px 22px; border-radius: 999px; background: rgb(24, 54, 49); color: rgb(255, 255, 255); font-size: 14px; font-weight: 600; text-decoration: none;">Apply Now</a>
+            </div>
+          </div>
+        </div>
+      
+        <div style="border: 1px solid rgb(227, 224, 217); border-radius: 20px; overflow: hidden;">
+          <button type="button" data-on="j.toggle" aria-expanded="false" style="width: 100%; border: 0px; background: rgb(255, 255, 255); padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; cursor: pointer; text-align: left; font-family: Inter, sans-serif;">
+            <span style="display: flex; flex-direction: column; gap: 4px;"><strong style="font-family: Outfit, sans-serif; font-size: 20px; color: rgb(20, 23, 22);">Procurement &amp; Store Coordinator</strong><span style="font-size: 14px; color: rgb(107, 113, 111);">Operations · 1–3 years</span></span>
+            <span style="padding: 8px 16px; border-radius: 999px; background: rgb(238, 244, 242); color: rgb(24, 54, 49); font-size: 13px; font-weight: 600;"><span data-v="j.label">View details</span></span>
+          </button>
+          <div data-if="j.open" hidden>
+            <div class="pb-in" style="padding: 0px 28px 28px; display: flex; flex-direction: column; gap: 14px; font-size: 14px; line-height: 1.7; color: rgb(61, 66, 65);">
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
+                <div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 14px; background: rgb(247, 246, 243);"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(107, 113, 111);">Minimum qualification</span><span style="font-size: 15px; color: rgb(20, 23, 22);">Diploma / Degree in Civil / Mechanical / Supply Chain, or any degree with relevant experience</span></div>
+                <div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 14px; background: rgb(247, 246, 243);"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(107, 113, 111);">Preferred experience</span><span style="font-size: 15px; color: rgb(20, 23, 22);">1–3 years</span></div>
+                <div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 14px; background: rgb(247, 246, 243);"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(107, 113, 111);">Essential qualities</span><span style="font-size: 15px; color: rgb(20, 23, 22);">Purchase coordination, inventory, vendor negotiation, stock control</span></div>
+              </div>
+              <a href="#apply" data-on="j.pick" class="pb-btn" style="align-self: flex-start; padding: 12px 22px; border-radius: 999px; background: rgb(24, 54, 49); color: rgb(255, 255, 255); font-size: 14px; font-weight: 600; text-decoration: none;">Apply Now</a>
+            </div>
+          </div>
+        </div>
+      
+    </div>
+    <div id="apply" style="scroll-margin-top: 140px; border-radius: 24px; background: rgb(24, 54, 49); padding: 32px 36px; display: flex; flex-direction: column; gap: 18px; box-shadow: rgba(184, 149, 90, 0) 0px 0px 0px 0px; transition: box-shadow 0.4s;">
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: baseline; color: rgb(255, 255, 255);"><strong style="font-family: Outfit, sans-serif; font-size: 24px;">Apply now</strong><span style="font-size: 14px; color: rgb(197, 211, 207);">No matching role? Choose "Other" and we'll keep your details on file.</span></div>
+      <form style="display: grid; grid-template-columns: repeat(4, minmax(0px, 1fr)) auto; gap: 12px; align-items: center;">
+        <input aria-label="Full name" placeholder="Full name" style="padding: 12px 14px; border-radius: 10px; border: 0px; font-size: 14px; font-family: Inter, sans-serif; background: rgb(255, 255, 255); color: rgb(20, 23, 22);">
+        <input aria-label="Phone" type="tel" placeholder="Phone" style="padding: 12px 14px; border-radius: 10px; border: 0px; font-size: 14px; font-family: Inter, sans-serif; background: rgb(255, 255, 255); color: rgb(20, 23, 22);">
+        <select aria-label="Position applied for" data-change="onPos" style="padding: 12px 14px; border-radius: 10px; border: 0px; font-size: 14px; font-family: Inter, sans-serif; background: rgb(255, 255, 255); color: rgb(20, 23, 22);"><option value="">Select position</option><option value="Operations &amp; Project Manager">Operations &amp; Project Manager</option><option value="Civil / Site Engineer">Civil / Site Engineer</option><option value="QS / BOQ / Billing Engineer">QS / BOQ / Billing Engineer</option><option value="Sales &amp; Marketing Executive">Sales &amp; Marketing Executive</option><option value="Procurement &amp; Store Coordinator">Procurement &amp; Store Coordinator</option><option value="Other">Other / general application</option></select>
+        <input aria-label="Resume link" placeholder="Resume link (Drive / LinkedIn)" style="padding: 12px 14px; border-radius: 10px; border: 0px; font-size: 14px; font-family: Inter, sans-serif; background: rgb(255, 255, 255); color: rgb(20, 23, 22);">
+        <button type="button" data-on="apply" class="pb-btn" style="padding: 12px 22px; border: 0px; border-radius: 999px; background: rgb(227, 218, 203); color: rgb(18, 41, 37); font-family: Inter, sans-serif; font-size: 14px; font-weight: 700; cursor: pointer; white-space: nowrap;"><span data-v="applyLabel">Submit Application</span></button>
+      </form>
+      <div data-if="applied" hidden><span class="pb-in" role="status" style="font-size: 14px; font-weight: 500; color: rgb(227, 218, 203);">Thanks for applying. We will be in touch.</span></div>
+    </div>
+  </section>
+
+  <div data-part="footer"><Footer /></div></div></div>
+</BaseLayout>

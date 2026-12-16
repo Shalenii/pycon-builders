@@ -1,0 +1,28 @@
+/*
+  Tailwind without its "preflight" reset: the pages are ported 1:1 from the design
+  export, which relies on normal browser defaults. Utilities and theme tokens are
+  still available for new work.
+*/
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@theme {
+  --font-inter: Inter, sans-serif;
+  --font-outfit: Outfit, sans-serif;
+
+  --color-ink: #0c1d1a;
+  --color-deep: #122925;
+  --color-forest: #183631;
+  --color-pine: #1f4a42;
+  --color-teal: #2a5f55;
+  --color-sand: #e3dacb;
+  --color-gold: #b8955a;
+  --color-stone: #efede8;
+  --color-line: #e3e0d9;
+  --color-mint: #eef4f2;
+  --color-mist: #c5d3cf;
+  --color-text: #2b2f2e;
+  --color-heading: #141716;
+  --color-body: #3d4241;
+}

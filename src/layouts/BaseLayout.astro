@@ -1,0 +1,96 @@
+---
+import '../styles/global.css';
+import '../styles/site.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  /** Value for <body data-page>, used by site.js (home | manufacturing | construction | discover) */
+  page: string;
+  image?: string;
+}
+
+const {
+  title,
+  description = 'Pycon Builders, Krishnagiri: automated solid concrete block manufacturing, construction, architecture and project management consultancy.',
+  page,
+  image = '/images/og-image.jpg',
+} = Astro.props;
+
+const site = Astro.site ?? new URL('https://www.pyconbuilders.com');
+const canonical = new URL(Astro.url.pathname, site).href;
+const ogImage = new URL(image, site).href;
+const gaId = import.meta.env.PUBLIC_GA_ID;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  '@id': `${site.origin}/#business`,
+  name: 'Pycon Builders',
+  slogan: 'Infrastructure meets innovation',
+  description,
+  url: site.origin,
+  logo: new URL('/images/logo-dark.png', site).href,
+  image: ogImage,
+  telephone: ['+91 96006 46119', '+91 96006 56119'],
+  email: 'pyconbuilders@gmail.com',
+  taxID: '33ALYPY2392L3ZZ',
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Krishnagiri',
+    postalCode: '635203',
+    addressRegion: 'Tamil Nadu',
+    addressCountry: 'IN',
+  },
+  hasMap: 'https://maps.app.goo.gl/fXokPTTtKtahbj828',
+  areaServed: 'Tamil Nadu',
+  knowsAbout: ['Solid concrete blocks', 'Construction', 'Architecture', 'Interior design', 'Landscape', 'Project management consultancy'],
+};
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>document.documentElement.classList.add('js');</script>
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/png" href="/images/logo-dark.png" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta name="theme-color" content="#0c1d1a" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Pycon Builders" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+
+    <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+
+    {gaId && (
+      <>
+        <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}></script>
+        <script is:inline define:vars={{ gaId }}>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', gaId);
+        </script>
+      </>
+    )}
+  </head>
+  <body data-page={page}>
+    <slot />
+    <script src="../scripts/site.js"></script>
+  </body>
+</html>
