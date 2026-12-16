@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EEF4F2"/><stop offset="1" stop-color="#DCD3C2"/></linearGradient>
+    <linearGradient id="drum" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4E8A7C"/><stop offset=".5" stop-color="#2A5F55"/><stop offset="1" stop-color="#183631"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect y="650" width="1200" height="150" fill="#C9BFAB"/>
+  <rect y="640" width="1200" height="12" fill="#B3A890"/>
+  <!-- hopper -->
+  <path d="M120 120 H520 L420 340 H220Z" fill="#2A5F55"/>
+  <path d="M140 120 Q320 40 500 120Z" fill="#8C8F85"/>
+  <g fill="#6F7774" opacity=".6"><circle cx="250" cy="100" r="8"/><circle cx="320" cy="82" r="10"/><circle cx="400" cy="96" r="7"/><circle cx="290" cy="110" r="6"/></g>
+  <rect x="100" y="110" width="440" height="22" rx="6" fill="#183631"/>
+  <rect x="280" y="340" width="80" height="60" fill="#183631"/>
+  <!-- falling mix -->
+  <g fill="#8C8F85"><circle cx="300" cy="420" r="9"/><circle cx="330" cy="445" r="7"/><circle cx="312" cy="475" r="8"/><circle cx="340" cy="500" r="6"/><circle cx="318" cy="520" r="7"/></g>
+  <!-- mixer drum -->
+  <rect x="200" y="530" width="420" height="110" rx="55" fill="url(#drum)"/>
+  <g stroke="#B8955A" stroke-width="8" stroke-linecap="round"><path d="M270 545 L250 625"/><path d="M360 545 L340 625"/><path d="M450 545 L430 625"/><path d="M540 545 L520 625"/></g>
+  <!-- feed belt to press -->
+  <path d="M600 600 L1020 380" stroke="#183631" stroke-width="30" stroke-linecap="round"/>
+  <path d="M600 600 L1020 380" stroke="#3F4846" stroke-width="14" stroke-linecap="round"/>
+  <g fill="#8C8F85"><circle cx="700" cy="538" r="11"/><circle cx="760" cy="507" r="9"/><circle cx="830" cy="470" r="12"/><circle cx="900" cy="434" r="9"/><circle cx="960" cy="404" r="11"/></g>
+  <g fill="#3F4846"><rect x="700" y="555" width="14" height="90"/><rect x="860" y="470" width="14" height="175"/></g>
+  <!-- press mould box -->
+  <rect x="960" y="300" width="200" height="340" fill="#F7F6F3" stroke="#183631" stroke-width="6"/>
+  <rect x="985" y="330" width="150" height="90" fill="#2A5F55"/>
+  <path d="M985 420 L1060 470 L1135 420" fill="#B8955A"/>
+  <rect x="1020" y="520" width="80" height="120" fill="#183631"/>
+  <!-- flow arrow -->
+  <g transform="translate(680 230)">
+    <rect width="230" height="60" rx="30" fill="#183631"/>
+    <path d="M40 30 H170 M150 14 L176 30 L150 46" stroke="#E3DACB" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

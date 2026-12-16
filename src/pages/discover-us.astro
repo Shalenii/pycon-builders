@@ -3,8 +3,8 @@ import { Image } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
-import imgCraneDusk from '../assets/images/crane-dusk.jpg';
-import imgTowerConstruction from '../assets/images/tower-construction.jpg';
+import imgCraneDusk from '../assets/illustrations/crane-dusk.svg';
+import imgTowerConstruction from '../assets/illustrations/tower-construction.svg';
 ---
 <BaseLayout title="Discover Us – About, Contact & Careers | Pycon Builders" page="discover">
 <div data-part="discoverus"><div style="font-family: Inter, sans-serif; color: rgb(43, 47, 46); background: rgb(255, 255, 255);">
@@ -29,7 +29,7 @@ import imgTowerConstruction from '../assets/images/tower-construction.jpg';
     </div>
   </section>
 
-  <nav aria-label="Discover Us sections" style="position: sticky; top: 0px; z-index: 10; background: rgba(255, 255, 255, 0.96); border-bottom: 1px solid rgb(227, 224, 217); box-shadow: rgba(20, 23, 22, 0.35) 0px 10px 24px -20px;">
+  <nav aria-label="Discover Us sections" style="position: sticky; top: var(--nav-h, 0px); z-index: 10; background: rgba(255, 255, 255, 0.96); border-bottom: 1px solid rgb(227, 224, 217); box-shadow: rgba(20, 23, 22, 0.35) 0px 10px 24px -20px;">
     <div style="max-width: 1280px; margin: 0px auto; padding: 28px clamp(24px, 5vw, 72px); display: flex; gap: 14px; flex-wrap: wrap; align-items: center;">
       <a href="#about" data-on="t.pick" class="pb-chip" aria-current="true" style="padding: 11px 22px; border-radius: 999px; font-size: 14px; font-weight: 600; text-decoration: none; transition: background-color 0.3s, color 0.3s; background: rgb(24, 54, 49); color: rgb(255, 255, 255);">About Us</a><a href="#contact" data-on="t.pick" class="pb-chip" aria-current="false" style="padding: 11px 22px; border-radius: 999px; font-size: 14px; font-weight: 600; text-decoration: none; transition: background-color 0.3s, color 0.3s; background: rgb(239, 237, 232); color: rgb(43, 47, 46);">Contact Us</a><a href="#careers" data-on="t.pick" class="pb-chip" aria-current="false" style="padding: 11px 22px; border-radius: 999px; font-size: 14px; font-weight: 600; text-decoration: none; transition: background-color 0.3s, color 0.3s; background: rgb(239, 237, 232); color: rgb(43, 47, 46);">Careers</a>
     </div>

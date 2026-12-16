@@ -7,6 +7,15 @@
   var setText = function (name, val, root) { $$('[data-v="' + name + '"]', root).forEach(function (el) { el.textContent = val; }); };
   var page = document.body.getAttribute('data-page');
 
+  /* ---------- Sticky header: expose its height as --nav-h ---------- */
+  var navWrap = $('[data-part="nav"]');
+  if (navWrap) {
+    var setNavH = function () { var h = getComputedStyle(navWrap).position === 'sticky' ? navWrap.offsetHeight : 0; document.documentElement.style.setProperty('--nav-h', h + 'px'); };
+    setNavH();
+    if (window.ResizeObserver) new ResizeObserver(setNavH).observe(navWrap);
+    else window.addEventListener('resize', setNavH);
+  }
+
   /* ---------- Navigation: Business Divisions dropdown ---------- */
   var navToggle = $('[data-on="toggle"]');
   var navMenu = navToggle ? $('[data-if="open"]', navToggle.parentNode) : null;

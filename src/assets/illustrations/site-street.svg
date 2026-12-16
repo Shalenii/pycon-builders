@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCEAE6"/><stop offset="1" stop-color="#F3ECDD"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <g fill="#FFFFFF" opacity=".8"><ellipse cx="220" cy="130" rx="90" ry="26"/><ellipse cx="900" cy="100" rx="120" ry="30"/></g>
+  <!-- finished house left -->
+  <g transform="translate(60 340)">
+    <rect x="0" y="80" width="300" height="260" fill="#F7F6F3" stroke="#183631" stroke-width="5"/>
+    <path d="M-20 90 L150 0 L320 90Z" fill="#2A5F55"/>
+    <rect x="40" y="140" width="70" height="60" fill="#8FC1B3"/><rect x="190" y="140" width="70" height="60" fill="#8FC1B3"/>
+    <rect x="120" y="230" width="60" height="110" fill="#B8955A"/>
+  </g>
+  <!-- house under construction (block walls) -->
+  <g transform="translate(450 300)">
+    <rect x="0" y="100" width="360" height="280" fill="#C9CCC8"/>
+    <g stroke="#9AA19E" stroke-width="3">
+      <path d="M0 140H360M0 180H360M0 220H360M0 260H360M0 300H360M0 340H360"/>
+      <path d="M60 100V140M150 100V140M240 100V140M330 100V140M30 140V180M120 140V180M210 140V180M300 140V180M60 180V220M150 180V220M240 180V220M330 180V220M30 220V260M120 220V260M210 220V260M300 220V260M60 260V300M150 260V300M240 260V300M330 260V300M30 300V340M120 300V340M210 300V340M300 300V340"/>
+    </g>
+    <rect x="60" y="180" width="80" height="80" fill="#3F4846"/>
+    <rect x="230" y="220" width="70" height="160" fill="#3F4846"/>
+    <rect x="-10" y="90" width="380" height="16" fill="#183631"/>
+    <g fill="#183631"><rect x="0" y="0" width="14" height="100"/><rect x="346" y="0" width="14" height="100"/><rect x="173" y="0" width="14" height="100"/></g>
+    <!-- scaffold -->
+    <g stroke="#B8955A" stroke-width="6" fill="none"><path d="M-40 380V60M400 380V60M-40 160H0M-40 260H0M360 160H400M360 260H400M-40 60L0 100M400 60L360 100"/></g>
+  </g>
+  <!-- trees -->
+  <g><rect x="972" y="560" width="16" height="120" fill="#3F4846"/><circle cx="980" cy="530" r="60" fill="#2A5F55"/><circle cx="1110" cy="560" r="46" fill="#4E8A7C"/><rect x="1103" y="590" width="14" height="90" fill="#3F4846"/></g>
+  <!-- road -->
+  <path d="M0 680 H1200 V800 H0Z" fill="#3F4846"/>
+  <g fill="#E3DACB"><rect x="60" y="735" width="90" height="10"/><rect x="260" y="735" width="90" height="10"/><rect x="460" y="735" width="90" height="10"/><rect x="660" y="735" width="90" height="10"/><rect x="860" y="735" width="90" height="10"/><rect x="1060" y="735" width="90" height="10"/></g>
+  <rect y="672" width="1200" height="10" fill="#B3A890"/>
+  <!-- block stack on site -->
+  <g fill="#A7ADAA" stroke="#6F7774" stroke-width="2"><rect x="860" y="620" width="40" height="26"/><rect x="900" y="620" width="40" height="26"/><rect x="880" y="594" width="40" height="26"/><rect x="860" y="646" width="40" height="26"/><rect x="900" y="646" width="40" height="26"/></g>
+</svg>

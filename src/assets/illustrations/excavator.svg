@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9EFEC"/><stop offset="1" stop-color="#F3ECDD"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="1020" cy="150" r="60" fill="#F4E3BE"/>
+  <path d="M0 500 Q300 440 600 480 T1200 470 V800 H0Z" fill="#D6CDBB"/>
+  <!-- dug earth -->
+  <path d="M0 600 H1200 V800 H0Z" fill="#A88A62"/>
+  <path d="M760 600 Q860 700 1000 600Z" fill="#7A6244"/>
+  <path d="M120 600 Q230 470 360 600Z" fill="#B8955A"/>
+  <g fill="#7A6244" opacity=".6"><circle cx="200" cy="560" r="8"/><circle cx="260" cy="540" r="6"/><circle cx="300" cy="575" r="7"/><circle cx="90" cy="680" r="7"/><circle cx="500" cy="720" r="9"/><circle cx="1100" cy="700" r="8"/></g>
+  <!-- excavator -->
+  <g transform="translate(360 300)">
+    <!-- tracks -->
+    <rect x="0" y="240" width="340" height="70" rx="35" fill="#2B2F2E"/>
+    <g fill="#6F7774"><circle cx="40" cy="275" r="22"/><circle cx="120" cy="275" r="16"/><circle cx="200" cy="275" r="16"/><circle cx="300" cy="275" r="22"/></g>
+    <rect x="40" y="215" width="260" height="30" fill="#3F4846"/>
+    <!-- body -->
+    <path d="M20 120 H280 V215 H20Z" fill="#B8955A"/>
+    <rect x="-20" y="150" width="60" height="65" rx="8" fill="#183631"/>
+    <!-- cab -->
+    <path d="M150 20 H260 L280 120 H150Z" fill="#B8955A"/>
+    <path d="M168 38 H248 L262 110 H168Z" fill="#8FC1B3"/>
+    <rect x="30" y="100" width="22" height="30" fill="#2B2F2E"/>
+    <!-- boom & arm -->
+    <path d="M270 150 L470 20 L500 50 L300 185Z" fill="#B8955A"/>
+    <path d="M470 20 L620 160 L590 190 L455 60Z" fill="#B8955A"/>
+    <path d="M300 160 L460 55" stroke="#C9CCC8" stroke-width="10"/>
+    <path d="M490 60 L600 170" stroke="#C9CCC8" stroke-width="8"/>
+    <!-- bucket -->
+    <path d="M580 160 L680 200 L660 290 L590 280 L570 220Z" fill="#183631"/>
+    <g fill="#183631"><path d="M600 280 l-6 20 l14 -18Z"/><path d="M625 284 l-4 20 l14 -18Z"/><path d="M650 288 l-2 20 l14 -18Z"/></g>
+    <path d="M600 210 Q630 190 660 220 L650 260 L600 250Z" fill="#7A6244"/>
+  </g>
+  <!-- safety cones -->
+  <g><path d="M120 650 L140 590 L160 650Z" fill="#C0533E"/><rect x="128" y="610" width="24" height="8" fill="#F7F6F3"/><rect x="110" y="648" width="60" height="8" fill="#2B2F2E"/></g>
+  <g><path d="M1040 650 L1060 590 L1080 650Z" fill="#C0533E"/><rect x="1048" y="610" width="24" height="8" fill="#F7F6F3"/><rect x="1030" y="648" width="60" height="8" fill="#2B2F2E"/></g>
+</svg>

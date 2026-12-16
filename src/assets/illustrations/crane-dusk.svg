@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C1D1A"/><stop offset=".5" stop-color="#2A5F55"/><stop offset=".85" stop-color="#B8955A"/><stop offset="1" stop-color="#E3C58E"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <g fill="#E3DACB"><circle cx="140" cy="90" r="2"/><circle cx="300" cy="60" r="1.6"/><circle cx="520" cy="110" r="2"/><circle cx="760" cy="70" r="1.6"/><circle cx="1000" cy="120" r="2"/><circle cx="1120" cy="50" r="1.6"/></g>
+  <circle cx="980" cy="180" r="36" fill="#F4E9D2" opacity=".9"/>
+  <!-- skyline silhouettes -->
+  <g fill="#0C1D1A">
+    <rect x="0" y="600" width="120" height="200"/><rect x="130" y="540" width="90" height="260"/><rect x="230" y="620" width="110" height="180"/>
+    <rect x="760" y="580" width="100" height="220"/><rect x="870" y="520" width="80" height="280"/><rect x="960" y="610" width="240" height="190"/>
+  </g>
+  <g fill="#B8955A" opacity=".8"><rect x="150" y="570" width="12" height="12"/><rect x="185" y="600" width="12" height="12"/><rect x="890" y="560" width="12" height="12"/><rect x="920" y="620" width="12" height="12"/><rect x="1000" y="650" width="12" height="12"/></g>
+  <!-- building under construction -->
+  <g fill="#183631"><rect x="400" y="380" width="320" height="420"/></g>
+  <g stroke="#2A5F55" stroke-width="4"><path d="M400 450H720M400 520H720M400 590H720M400 660H720M400 730H720M480 380V800M560 380V800M640 380V800"/></g>
+  <g fill="#E3C58E" opacity=".85"><rect x="410" y="530" width="60" height="50"/><rect x="570" y="600" width="60" height="50"/><rect x="650" y="460" width="60" height="50"/></g>
+  <!-- crane silhouette -->
+  <g stroke="#0C1D1A" stroke-width="6" fill="none">
+    <path d="M560 380 V90 M590 380 V90"/>
+    <path d="M560 360 L590 330 L560 300 L590 270 L560 240 L590 210 L560 180 L590 150 L560 120 L590 90"/>
+    <path d="M200 90 H1000 M200 110 H590"/>
+    <path d="M575 30 V90 M575 30 L210 90 M575 30 L990 90"/>
+  </g>
+  <rect x="920" y="96" width="80" height="44" fill="#0C1D1A"/>
+  <path d="M320 110 V260" stroke="#0C1D1A" stroke-width="3"/>
+  <rect x="290" y="260" width="60" height="22" fill="#0C1D1A"/>
+  <circle cx="575" cy="28" r="6" fill="#C0533E"/>
+  <circle cx="1000" cy="88" r="5" fill="#C0533E"/>
+</svg>
